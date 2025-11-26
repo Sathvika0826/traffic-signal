@@ -1,0 +1,61 @@
+.traffic-signal-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.signal-box {
+  background-color: #333;
+  width: 200px;
+  align-items: center;
+  padding: 20px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border: 5px solid #000;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.light {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #555; /* Default inactive color, overridden by directive */
+  transition: all 0.3s ease;
+  border: 2px solid rgba(0, 0, 0, 0.2);
+}
+
+.controls {
+  display: flex;
+  gap: 10px;
+
+  button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    transition: background-color 0.2s;
+
+    &:hover {
+      background-color: #0056b3;
+    }
+
+    &:disabled {
+      background-color: #ccc;
+      cursor: not-allowed;
+    }
+
+    &.active {
+      background-color: #dc3545;
+      &:hover {
+        background-color: #a71d2a;
+      }
+    }
+  }
+}
